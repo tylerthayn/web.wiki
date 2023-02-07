@@ -62,3 +62,28 @@
 [jquery.home]: https://www.npmjs.com/package/jquery
 [jquery.npm]: https://www.npmjs.com/package/jquery
 [jquery.github]: https://www.npmjs.com/package/jquery
+
+[jqueryui.home]: https://www.npmjs.com/package/jquery
+[jqueryui.npm]: https://www.npmjs.com/package/jquery
+[jqueryui.github]: https://www.npmjs.com/package/jquery
+
+[lodash.home]: https://www.npmjs.com/package/jquery
+[lodash.npm]: https://www.npmjs.com/package/jquery
+[lodash.github]: https://www.npmjs.com/package/jquery
+
+[requirejs.home]: https://www.npmjs.com/package/jquery
+[requirejs.npm]: https://www.npmjs.com/package/jquery
+[requirejs.github]: https://www.npmjs.com/package/jquery
+
+[core.home]: https://www.npmjs.com/package/jquery
+[core.npm]: https://www.npmjs.com/package/jquery
+[core.github]: https://www.npmjs.com/package/jquery
+
+[_jQuery.home]: https://www.npmjs.com/package/jquery
+[_jQuery.npm]: https://www.npmjs.com/package/jquery
+[_jQuery.github]: https://www.npmjs.com/package/jquery
+
+[Ui.home]: https://www.npmjs.com/package/jquery
+[Ui.npm]: https://www.npmjs.com/package/jquery
+[Ui.github]: https://www.npmjs.com/package/jquery
+
