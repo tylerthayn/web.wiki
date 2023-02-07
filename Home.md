@@ -9,7 +9,7 @@
 | lodash | [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
 | notifyjs | [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
 | requirejs | [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
-| @tyler.thayn/js.core| [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
+| @tyler.thayn/js.core| [![homepage][home]][core.home]|[![npm][npm]][core.npm]|[![github][github]][core.github]|
 | @tyler.thayn/jquery| [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
 | @tyler.thayn/styles| [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
 | @tyler.thayn/ui| [![homepage][home]][jquery.home]|[![npm][npm]][jquery.home]|[![github][github]][jquery.home]|
@@ -75,9 +75,9 @@
 [requirejs.npm]: https://www.npmjs.com/package/jquery
 [requirejs.github]: https://www.npmjs.com/package/jquery
 
-[core.home]: https://www.npmjs.com/package/jquery
-[core.npm]: https://www.npmjs.com/package/jquery
-[core.github]: https://www.npmjs.com/package/jquery
+[core.home]: https://github.com/tylerthayn/js.core/wiki
+[core.npm]: https://www.npmjs.com/package/@tyler.thayn/js.core
+[core.github]: https://github.com/tylerthayn/js.core
 
 [_jQuery.home]: https://www.npmjs.com/package/jquery
 [_jQuery.npm]: https://www.npmjs.com/package/jquery
